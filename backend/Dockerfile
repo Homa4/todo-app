@@ -17,7 +17,7 @@ COPY src ./src
 COPY --from=deps /app/node_modules ./node_modules
 
 RUN mkdir -p /data
-VOLUME ["/data"]
+# VOLUME ["/data"]
 
 EXPOSE 4000
 CMD ["node", "src/server.js"]
